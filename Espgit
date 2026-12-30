@@ -1,8 +1,0 @@
-# Inicializar repositorio
-git init
-git add .
-git commit -m "Servidor ESP32"
-
-# Crear repositorio en GitHub y subir
-git remote add origin https://github.com/TU-USUARIO/esp32-server.git
-git push -u origin main
